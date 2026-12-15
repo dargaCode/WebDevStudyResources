@@ -294,6 +294,9 @@ JS definitely has some interesting and potentially-confusing quirks, but learnin
 *   [YouTube / Kyle Robinson Young - Mastering JavaScript Callbacks](https://youtu.be/qN0dkXj7jc0)
     * Free - 1 Lesson (15 minutes)
 
+*   [BestJSON - Preserve Large Numbers and Identifiers in JSON](https://bestjson.com/learn/json-large-numbers)
+    * Free - Article
+
 ## Back-End Development
 "Back-end" largely refers to gathering and assembling information on the server side, before sending it to the browser to be displayed.
 
